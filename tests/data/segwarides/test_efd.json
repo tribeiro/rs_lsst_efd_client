@@ -1,0 +1,8 @@
+{
+  "host": "test.example.com",
+  "schema_registry": "https://registry.example.com",
+  "port": "443",
+  "username": "user",
+  "password": "pass",
+  "path": "/influxdb/"
+}
